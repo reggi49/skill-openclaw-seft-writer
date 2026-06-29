@@ -1,0 +1,18 @@
+# Environment & HTTP
+python-dotenv==1.0.1
+httpx==0.27.0
+
+# AI & Image Processing
+google-generativeai==0.4.1
+Pillow==10.3.0
+
+# Scraper Engine & Parsers
+scrapling
+readability-lxml==0.8.1
+lxml==5.2.1
+lxml_html_clean==0.1.1
+
+# Scrapling Stealth Dependencies (The Anti-Bot Killers)
+curl_cffi
+patchright
+msgspec
